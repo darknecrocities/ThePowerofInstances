@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instance Control | Power of Friendship</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particle-container"></div>
+    
+    <main class="control-panel">
+        <header class="panel-header">
+            <h1 class="glitch" data-text="SYSTEM CONTROL">SYSTEM CONTROL</h1>
+            <div id="status-indicator" class="status-indicator stopped">
+                <span class="pulse-dot"></span>
+                <span id="status-text">SYSTEM OFFLINE</span>
+            </div>
+        </header>
+
+        <section class="control-center">
+            <div class="button-container">
+                <button id="main-control-btn" class="control-btn stopped" title="Press SPACE to toggle">
+                    <div class="btn-ripple"></div>
+                    <div class="btn-content">
+                        <svg id="icon-play" viewBox="0 0 24 24" class="icon active">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                        <svg id="icon-stop" viewBox="0 0 24 24" class="icon">
+                            <path d="M6 6h12v12H6z"/>
+                        </svg>
+                    </div>
+                    <div class="loading-ring"></div>
+                </button>
+            </div>
+            
+            <div class="instruction-text">PRESS MAIN BUTTON TO TOGGLE STATE</div>
+        </section>
+
+        <footer class="panel-footer">
+            <div class="coord-display">SEC-04 // INSTANCE-PX</div>
+            <div class="shortcut-info">KEY: [SPACE]</div>
+        </footer>
+    </main>
+
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
